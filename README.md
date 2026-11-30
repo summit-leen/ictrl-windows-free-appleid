@@ -4,6 +4,8 @@
 >
 > 目标：把 [OpenMinis/iCTRL](https://github.com/OpenMinis/iCTRL) 的 `iCTRLUITests-Runner` 装进 iPhone，让手机上的 App（例如自己写的客户端）通过 `ictrl://` + `127.0.0.1:8200` 控制本机。
 
+English version: [README.en.md](README.en.md)
+
 本文是 2026-11-30 一次**从零到成功**的完整记录：走过的三条死路、最终走通的路径、以及途中出现的**每一条报错原文与解法**。所有结论都在真机上验证过，未验证的地方会明确标注。
 
 ---
